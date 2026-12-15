@@ -1,0 +1,97 @@
+{
+  "releases": [
+    {
+      "id": "2025",
+      "title": "إحصاءات النقل على الطرق لعام 2025",
+      "tables": 92,
+      "rows": 1908,
+      "url": "releases/2025.html",
+      "publishedOn": "2026-11-05",
+      "methodologyAvailable": true,
+      "source": "ملفات النشرة المعتمدة"
+    },
+    {
+      "id": "2024",
+      "title": "إحصاءات النقل على الطرق لعام 2024",
+      "tables": 60,
+      "rows": 993,
+      "url": "releases/2024.html",
+      "publishedOn": null,
+      "methodologyAvailable": false,
+      "source": "Road Transport Statistics 2024_AR (1) (1).xlsx"
+    },
+    {
+      "id": "2023",
+      "title": "إحصاءات النقل البري لعام 2023",
+      "tables": 46,
+      "rows": 617,
+      "url": "releases/2023.html",
+      "publishedOn": null,
+      "methodologyAvailable": false,
+      "source": "Land Transport Statistics table 2023-AR.xlsx"
+    },
+    {
+      "id": "2022",
+      "title": "إحصاءات النقل البري لعام 2022",
+      "tables": 29,
+      "rows": 298,
+      "url": "releases/2022.html",
+      "publishedOn": null,
+      "methodologyAvailable": false,
+      "source": "Land Transport Statistics table 2022-AR.xlsx"
+    }
+  ],
+  "extraction": [
+    {
+      "year": "2022",
+      "workbook": "Land Transport Statistics table 2022-AR.xlsx",
+      "sha256": "0528c82774e0b83ceeb3c7e1cfac74a5ae4335503987bd0c184365753c361515",
+      "tables": 29,
+      "rows": 298,
+      "source_cells_verified": 1859,
+      "numeric_cells_verified": 1463,
+      "highlights": [
+        "2!C8",
+        "1!C10",
+        "1!C11"
+      ]
+    },
+    {
+      "year": "2023",
+      "workbook": "Land Transport Statistics table 2023-AR.xlsx",
+      "sha256": "6ba01d019f7490e5c0b423e976e4c9b03b26ec0941924d69ac2692e21641b8fb",
+      "tables": 46,
+      "rows": 617,
+      "source_cells_verified": 15944,
+      "numeric_cells_verified": 15175,
+      "highlights": [
+        "3!C7",
+        "1!F16",
+        "1!F17"
+      ]
+    },
+    {
+      "year": "2024",
+      "workbook": "Road Transport Statistics 2024_AR (1) (1).xlsx",
+      "sha256": "3eacfea511ba7f7cfc1f042c4d1a72ffd49aee5f415b7711f025a26e67e5f102",
+      "tables": 60,
+      "rows": 993,
+      "source_cells_verified": 19328,
+      "numeric_cells_verified": 18011,
+      "highlights": [
+        "1-4!B8",
+        "1-2!C10",
+        "1-2!D10"
+      ]
+    }
+  ],
+  "template_css_sha256": "bc5271e7ff641c15348650b904432990c56a7b7a7a8c357796e1bd927a98bd12",
+  "publication_js_sha256": "64c3e41ea318ab4f0544a1edcea4a9482e9d8dc2ca6d388990bf57dbfb4bd938",
+  "checks": {
+    "native_templates": 4,
+    "table_and_chart_templates": 227,
+    "picker_states": 12,
+    "browser_matrix_tested": false,
+    "liferay_tested": false
+  }
+}

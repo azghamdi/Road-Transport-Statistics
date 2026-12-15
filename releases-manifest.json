@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2025",
+    "title": "إحصاءات النقل على الطرق لعام 2025",
+    "tables": 92,
+    "rows": 1908,
+    "url": "releases/2025.html",
+    "publishedOn": "2026-11-05",
+    "methodologyAvailable": true,
+    "source": "ملفات النشرة المعتمدة"
+  },
+  {
+    "id": "2024",
+    "title": "إحصاءات النقل على الطرق لعام 2024",
+    "tables": 60,
+    "rows": 993,
+    "url": "releases/2024.html",
+    "publishedOn": null,
+    "methodologyAvailable": false,
+    "source": "Road Transport Statistics 2024_AR (1) (1).xlsx"
+  },
+  {
+    "id": "2023",
+    "title": "إحصاءات النقل البري لعام 2023",
+    "tables": 46,
+    "rows": 617,
+    "url": "releases/2023.html",
+    "publishedOn": null,
+    "methodologyAvailable": false,
+    "source": "Land Transport Statistics table 2023-AR.xlsx"
+  },
+  {
+    "id": "2022",
+    "title": "إحصاءات النقل البري لعام 2022",
+    "tables": 29,
+    "rows": 298,
+    "url": "releases/2022.html",
+    "publishedOn": null,
+    "methodologyAvailable": false,
+    "source": "Land Transport Statistics table 2022-AR.xlsx"
+  }
+]
